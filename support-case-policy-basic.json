@@ -1,0 +1,20 @@
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "AllowSupportCaseOperations",
+            "Effect": "Allow",
+            "Action": [
+                "support:CreateCase",
+                "support:DescribeCases",
+                "support:DescribeCommunications",
+                "support:AddCommunicationToCase",
+                "support:AddAttachmentsToSet",
+                "support:DescribeAttachment",
+                "support:DescribeSeverityLevels",
+                "support:DescribeServices"
+            ],
+            "Resource": "*"
+        }
+    ]
+}

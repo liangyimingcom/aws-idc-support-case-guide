@@ -1,0 +1,31 @@
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "AllowSupportCaseOperations",
+            "Effect": "Allow",
+            "Action": [
+                "support:AddAttachmentsToSet",
+                "support:AddCommunicationToCase",
+                "support:CreateCase",
+                "support:DescribeAttachment",
+                "support:DescribeCases",
+                "support:DescribeCommunications",
+                "support:DescribeCreateCaseOptions",
+                "support:DescribeServices",
+                "support:DescribeSeverityLevels",
+                "support:DescribeSupportLevel",
+                "support:DescribeSupportedLanguages",
+                "support:DescribeTrustedAdvisorCheckRefreshStatuses",
+                "support:DescribeTrustedAdvisorCheckResult",
+                "support:DescribeTrustedAdvisorCheckSummaries",
+                "support:DescribeTrustedAdvisorChecks",
+                "support:RefreshTrustedAdvisorCheck",
+                "support:SearchForCases",
+                "support:InitiateChatForCase",
+                "support:InitiateCallForCase"
+            ],
+            "Resource": "*"
+        }
+    ]
+}
